@@ -1,3 +1,4 @@
 # ignore the target folder in my rust project
 /terminal-pong/target/
 target/
+.claude
